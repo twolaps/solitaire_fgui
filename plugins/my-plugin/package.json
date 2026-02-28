@@ -1,0 +1,11 @@
+{
+  "name": "my-plugin",
+  "displayName": "发布代码",
+  "description": "",
+  "version": "1.0",
+  "author": {
+    "name": "Edison"
+  },
+  "icon": "",
+  "main": "main.js"
+}

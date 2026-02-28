@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="100,143" pivot="0.5,0.5" anchor="true">
+  <controller name="ctrlSide" pages="0,front,1,back" selected="0"/>
+  <displayList>
+    <image id="n0_mi1b" name="n0" src="mi1b8" fileName="res/back-0.png" xy="0,-1" size="100,143" aspect="true">
+      <gearDisplay controller="ctrlSide" pages="1"/>
+    </image>
+    <loader id="n1_mi1b" name="typeLoader" xy="0,0" size="100,143" aspect="true" url="ui://1yx7aoelc4e6e" fill="scaleFree" clearOnPublish="true">
+      <gearDisplay controller="ctrlSide" pages="0"/>
+    </loader>
+  </displayList>
+</component>

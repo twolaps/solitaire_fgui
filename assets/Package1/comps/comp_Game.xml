@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="720,1280">
+  <controller name="ctrlGuide" pages="0,,1," selected="0"/>
+  <controller name="ctrlBg" pages="0,,1," selected="0"/>
+  <displayList>
+    <image id="n6_ibyp" name="bg" src="ibyp6" fileName="res/Package1_atlas_ibyp5.jpg" xy="0,0" size="720,1607" aspect="true"/>
+    <image id="n14_fjen" name="bg2" src="fjen1a" fileName="res/Gemini_Generated_Image_azpz7azpz7azpz7a.jpg" xy="-1083,0" size="2887,1280" aspect="true" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n8_mi1b" name="cardCon" src="mi1bb" fileName="comps/comp_CardArea.xml" xy="0,374">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n9_c4e6" name="handCard" src="mi1b7" fileName="comps/comp_Card.xml" xy="525,1146">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </component>
+    <component id="n10_c4e6" name="shuffleArea" src="c4e6c" fileName="comps/comp_Shuffle.xml" xy="48,1074">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </component>
+    <loader id="n13_c4e6" name="btnDownload" xy="-366,640" pivot="0.5,0.5" anchor="true" size="720,242" url="ui://1yx7aoelc4e615">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <component id="n17_fjen" name="comStart" src="fjen1c" fileName="comps/comp_Start.xml" xy="-40,340">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <graph id="n19_pqij" name="mask" xy="0,0" size="720,1280" type="rect" lineColor="#80000000" fillColor="#80000000">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </graph>
+    <component id="n18_1149i" name="compArrow" src="1149i1d" fileName="comps/comp_Arrow.xml" xy="-341,1377"/>
+    <loader id="n11_c4e6" name="imgTitle" xy="-602,236" size="590,276" url="ui://1yx7aoelc4e6d">
+      <gearIcon controller="ctrlGuide" pages="1" values="ui://1yx7aoelc4e614" default="ui://1yx7aoelc4e6d"/>
+    </loader>
+  </displayList>
+</component>

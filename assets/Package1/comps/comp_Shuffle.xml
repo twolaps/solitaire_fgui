@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="372,144">
+  <displayList>
+    <component id="n0_c4e6" name="card2" src="mi1b7" fileName="comps/comp_Card.xml" xy="50,72"/>
+    <component id="n1_c4e6" name="card1" src="mi1b7" fileName="comps/comp_Card.xml" xy="89,72"/>
+  </displayList>
+</component>

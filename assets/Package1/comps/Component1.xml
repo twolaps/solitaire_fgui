@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="720,530">
+  <displayList>
+    <component id="n0_mi1b" name="n0" src="mi1b7" fileName="comps/comp_Card.xml" xy="358,72"/>
+    <component id="n1_mi1b" name="n1" src="mi1b7" fileName="comps/comp_Card.xml" xy="308,144"/>
+    <component id="n2_mi1b" name="n2" src="mi1b7" fileName="comps/comp_Card.xml" xy="408,144"/>
+    <component id="n3_mi1b" name="n3" src="mi1b7" fileName="comps/comp_Card.xml" xy="258,216"/>
+    <component id="n4_mi1b" name="n4" src="mi1b7" fileName="comps/comp_Card.xml" xy="358,216"/>
+    <component id="n5_mi1b" name="n5" src="mi1b7" fileName="comps/comp_Card.xml" xy="458,216"/>
+    <component id="n6_mi1b" name="n6" src="mi1b7" fileName="comps/comp_Card.xml" xy="208,288"/>
+    <component id="n7_mi1b" name="n7" src="mi1b7" fileName="comps/comp_Card.xml" xy="308,288"/>
+    <component id="n8_mi1b" name="n8" src="mi1b7" fileName="comps/comp_Card.xml" xy="408,287"/>
+    <component id="n9_mi1b" name="n9" src="mi1b7" fileName="comps/comp_Card.xml" xy="508,288"/>
+    <component id="n10_mi1b" name="n10" src="mi1b7" fileName="comps/comp_Card.xml" xy="158,360"/>
+    <component id="n11_mi1b" name="n11" src="mi1b7" fileName="comps/comp_Card.xml" xy="258,360"/>
+    <component id="n12_mi1b" name="n12" src="mi1b7" fileName="comps/comp_Card.xml" xy="358,360"/>
+    <component id="n13_mi1b" name="n13" src="mi1b7" fileName="comps/comp_Card.xml" xy="458,360"/>
+    <component id="n14_mi1b" name="n14" src="mi1b7" fileName="comps/comp_Card.xml" xy="558,360"/>
+    <component id="n15_mi1b" name="n15" src="mi1b7" fileName="comps/comp_Card.xml" xy="108,432"/>
+    <component id="n16_mi1b" name="n16" src="mi1b7" fileName="comps/comp_Card.xml" xy="208,432"/>
+    <component id="n17_mi1b" name="n17" src="mi1b7" fileName="comps/comp_Card.xml" xy="308,431"/>
+    <component id="n18_mi1b" name="n18" src="mi1b7" fileName="comps/comp_Card.xml" xy="408,432"/>
+    <component id="n19_mi1b" name="n19" src="mi1b7" fileName="comps/comp_Card.xml" xy="508,432"/>
+    <component id="n20_mi1b" name="n20" src="mi1b7" fileName="comps/comp_Card.xml" xy="608,432"/>
+  </displayList>
+</component>
