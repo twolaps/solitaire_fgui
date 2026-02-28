@@ -4,48 +4,48 @@
     <component id="t01j2" name="comp_Game.xml" path="/comps/" exported="true"/>
     <image id="ibyp6" name="bg_portrait.jpg" path="/res/" atlas="alone_npot"/>
     <component id="mi1b7" name="comp_Card.xml" path="/comps/" exported="true"/>
-    <image id="mi1b8" name="card_back.png" path="/res/"/>
+    <image id="mi1b8" name="card_back.png" path="/res/" duplicatePadding="true"/>
     <component id="mi1ba" name="Component1.xml" path="/comps/"/>
     <component id="mi1bb" name="comp_CardArea.xml" path="/comps/"/>
     <component id="c4e6c" name="comp_Shuffle.xml" path="/comps/"/>
-    <image id="c4e6d" name="guide_1.png" path="/res/"/>
-    <image id="c4e6e" name="heart_1.png" path="/res/card/" exported="true"/>
-    <image id="c4e6f" name="heart_2.png" path="/res/card/" exported="true"/>
-    <image id="c4e6g" name="heart_3.png" path="/res/card/" exported="true"/>
-    <image id="c4e6h" name="heart_4.png" path="/res/card/" exported="true"/>
-    <image id="c4e6i" name="heart_5.png" path="/res/card/" exported="true"/>
-    <image id="c4e6j" name="heart_6.png" path="/res/card/" exported="true"/>
-    <image id="c4e6k" name="heart_7.png" path="/res/card/" exported="true"/>
-    <image id="c4e6l" name="heart_8.png" path="/res/card/" exported="true"/>
-    <image id="c4e6m" name="heart_9.png" path="/res/card/" exported="true"/>
-    <image id="c4e6n" name="heart_10.png" path="/res/card/" exported="true"/>
-    <image id="c4e6o" name="heart_11.png" path="/res/card/" exported="true"/>
-    <image id="c4e6p" name="heart_12.png" path="/res/card/" exported="true"/>
-    <image id="c4e6q" name="heart_13.png" path="/res/card/" exported="true"/>
-    <image id="c4e6r" name="spade_1.png" path="/res/card/" exported="true"/>
-    <image id="c4e6s" name="spade_2.png" path="/res/card/" exported="true"/>
-    <image id="c4e6t" name="spade_3.png" path="/res/card/" exported="true"/>
-    <image id="c4e6u" name="spade_4.png" path="/res/card/" exported="true"/>
-    <image id="c4e6v" name="spade_5.png" path="/res/card/" exported="true"/>
-    <image id="c4e6w" name="spade_6.png" path="/res/card/" exported="true"/>
-    <image id="c4e6x" name="spade_7.png" path="/res/card/" exported="true"/>
-    <image id="c4e6y" name="spade_8.png" path="/res/card/" exported="true"/>
-    <image id="c4e6z" name="spade_9.png" path="/res/card/" exported="true"/>
-    <image id="c4e610" name="spade_10.png" path="/res/card/" exported="true"/>
-    <image id="c4e611" name="spade_11.png" path="/res/card/" exported="true"/>
-    <image id="c4e612" name="spade_12.png" path="/res/card/" exported="true"/>
-    <image id="c4e613" name="spade_13.png" path="/res/card/" exported="true"/>
-    <image id="c4e614" name="guide_2.png" path="/res/"/>
-    <image id="c4e615" name="btn_download.png" path="/res/"/>
+    <image id="c4e6d" name="guide_1.png" path="/res/" duplicatePadding="true"/>
+    <image id="c4e6e" name="heart_1.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6f" name="heart_2.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6g" name="heart_3.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6h" name="heart_4.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6i" name="heart_5.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6j" name="heart_6.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6k" name="heart_7.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6l" name="heart_8.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6m" name="heart_9.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6n" name="heart_10.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6o" name="heart_11.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6p" name="heart_12.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6q" name="heart_13.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6r" name="spade_1.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6s" name="spade_2.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6t" name="spade_3.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6u" name="spade_4.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6v" name="spade_5.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6w" name="spade_6.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6x" name="spade_7.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6y" name="spade_8.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e6z" name="spade_9.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e610" name="spade_10.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e611" name="spade_11.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e612" name="spade_12.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e613" name="spade_13.png" path="/res/card/" exported="true" duplicatePadding="true"/>
+    <image id="c4e614" name="guide_2.png" path="/res/" duplicatePadding="true"/>
+    <image id="c4e615" name="btn_download.png" path="/res/" duplicatePadding="true"/>
     <sound id="fjen16" name="collect.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen17" name="deal.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen18" name="error.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen19" name="move.mp3" path="/res/sfx/" exported="true"/>
     <image id="fjen1a" name="bg_landscape.jpg" path="/res/" atlas="alone_npot"/>
-    <image id="fjen1b" name="icon_finger.png" path="/res/"/>
+    <image id="fjen1b" name="icon_finger.png" path="/res/" duplicatePadding="true"/>
     <component id="fjen1c" name="comp_Start.xml" path="/comps/"/>
     <component id="1149i1d" name="comp_Arrow.xml" path="/comps/" exported="true"/>
-    <image id="1149i1e" name="icon_arrow.png" path="/res/"/>
+    <image id="1149i1e" name="icon_arrow.png" path="/res/" duplicatePadding="true"/>
   </resources>
   <publish name="" genCode="true"/>
 </packageDescription>
