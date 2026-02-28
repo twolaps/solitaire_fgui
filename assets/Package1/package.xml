@@ -2,13 +2,13 @@
 <packageDescription id="1yx7aoel">
   <resources>
     <component id="t01j2" name="comp_Game.xml" path="/comps/" exported="true"/>
-    <image id="ibyp6" name="Package1_atlas_ibyp5.jpg" path="/res/" atlas="alone_npot"/>
+    <image id="ibyp6" name="bg_portrait.jpg" path="/res/" atlas="alone_npot"/>
     <component id="mi1b7" name="comp_Card.xml" path="/comps/" exported="true"/>
-    <image id="mi1b8" name="back-0.png" path="/res/"/>
+    <image id="mi1b8" name="card_back.png" path="/res/"/>
     <component id="mi1ba" name="Component1.xml" path="/comps/"/>
     <component id="mi1bb" name="comp_CardArea.xml" path="/comps/"/>
     <component id="c4e6c" name="comp_Shuffle.xml" path="/comps/"/>
-    <image id="c4e6d" name="Gemini_Generated_Image_23k5ww23k5ww23k5.png" path="/res/"/>
+    <image id="c4e6d" name="guide_1.png" path="/res/"/>
     <image id="c4e6e" name="heart_1.png" path="/res/card/" exported="true"/>
     <image id="c4e6f" name="heart_2.png" path="/res/card/" exported="true"/>
     <image id="c4e6g" name="heart_3.png" path="/res/card/" exported="true"/>
@@ -35,17 +35,17 @@
     <image id="c4e611" name="spade_11.png" path="/res/card/" exported="true"/>
     <image id="c4e612" name="spade_12.png" path="/res/card/" exported="true"/>
     <image id="c4e613" name="spade_13.png" path="/res/card/" exported="true"/>
-    <image id="c4e614" name="Gemini_Generated_Image_ottil4ottil4otti.png" path="/res/"/>
-    <image id="c4e615" name="resource_2.png" path="/res/"/>
+    <image id="c4e614" name="guide_2.png" path="/res/"/>
+    <image id="c4e615" name="btn_download.png" path="/res/"/>
     <sound id="fjen16" name="collect.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen17" name="deal.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen18" name="error.mp3" path="/res/sfx/" exported="true"/>
     <sound id="fjen19" name="move.mp3" path="/res/sfx/" exported="true"/>
-    <image id="fjen1a" name="Gemini_Generated_Image_azpz7azpz7azpz7a.jpg" path="/res/" atlas="alone_npot"/>
-    <image id="fjen1b" name="resource_1.png" path="/res/"/>
+    <image id="fjen1a" name="bg_landscape.jpg" path="/res/" atlas="alone_npot"/>
+    <image id="fjen1b" name="icon_finger.png" path="/res/"/>
     <component id="fjen1c" name="comp_Start.xml" path="/comps/"/>
     <component id="1149i1d" name="comp_Arrow.xml" path="/comps/" exported="true"/>
-    <image id="1149i1e" name="Gemini_Generated_Image_ft50qeft50qeft50 (1).png" path="/res/"/>
+    <image id="1149i1e" name="icon_arrow.png" path="/res/"/>
   </resources>
   <publish name="" genCode="true"/>
 </packageDescription>
